@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counting Down to Your Special Day 💕</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation" id="bg-animation"></div>
+    
+    <!-- Welcome Screen -->
+    <div class="welcome-screen" id="welcome-screen">
+        <div class="welcome-content">
+            <h1 class="welcome-title">Hey Madamm/Goruuu 💕</h1>
+            <p class="welcome-subtitle">I have a little surprise for you.</p>
+            <button class="click-me-btn" id="start-btn">Click Me! ✨</button>
+        </div>
+    </div>
+
+    <!-- Main Countdown Screen (Hidden initially) -->
+    <div class="container" id="main-content" style="display: none; opacity: 0;">
+        <div class="glass-card">
+            <h1 class="title">Just 1 Month Left or 2 months ki bolo! 💕</h1>
+            <p class="subtitle">The countdown to your special day has begun...</p>
+            
+            <div class="photo-gallery">
+                <img src="images/WhatsApp Image 2026-05-07 at 14.48.17.jpeg" alt="Cute Memory 1" class="gallery-img active">
+                <img src="images/WhatsApp Image 2026-05-07 at 14.48.18.jpeg" alt="Cute Memory 2" class="gallery-img">
+                <img src="images/WhatsApp Image 2026-05-07 at 14.48.18 (1).jpeg" alt="Cute Memory 3" class="gallery-img">
+                <img src="images/photo4.jpeg" alt="Cute Memory 4" class="gallery-img">
+                <img src="images/WhatsApp Image 2026-05-07 at 15.11.46 (1).jpeg" alt="Cute Memory 5" class="gallery-img">
+                <img src="images/WhatsApp Image 2026-05-07 at 15.11.46 (2).jpeg" alt="Cute Memory 6" class="gallery-img">
+            </div>
+
+            <div class="countdown-container">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <span class="label">Days</span>
+                </div>
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <span class="label">Hours</span>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <span class="label">Mins</span>
+                </div>
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <span class="label">Secs</span>
+                </div>
+            </div>
+            
+            <p class="footer-text">I can't wait to celebrate with you! 🥰</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
